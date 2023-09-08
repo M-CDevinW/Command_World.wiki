@@ -1,0 +1,1 @@
+Welcome to the Command_World wiki! This wiki details exact stats and details of all origins and powers. It is also planned to include a changelog.
